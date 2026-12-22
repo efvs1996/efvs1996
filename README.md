@@ -7,7 +7,7 @@ Most of my code lives in private repositories, which is why the contribution gra
 ### What I'm building
 
 - **[MakeHDR](https://makehdr.com)**: converts photos and video to HDR. Next.js on the web, plus native Swift and desktop apps. Installers are in [makehdr-releases](https://github.com/efvs1996/makehdr-releases).
-- **[BannerMotion](https://bannermotion.com)** (not launched yet): you write a prompt and get an animated HTML5 ad or a video. I wrote the animation engine from scratch.
+- **[MotionBanner](https://motionbanner.com)** (not launched yet): you write a prompt and get an animated HTML5 ad or a video. I wrote the animation engine from scratch.
 - **[PosterLab CR](https://posterlabcr.com)**: an online poster store I built for a client, with Next.js and Payload CMS.
 
 ### How I work
